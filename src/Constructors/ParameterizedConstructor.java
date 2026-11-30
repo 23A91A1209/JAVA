@@ -6,9 +6,9 @@ public class ParameterizedConstructor {
    int age;
    //constructor creation
    ParameterizedConstructor(String studentname,int studentroll, int studentage){
-       name=studentname;
-       rollNumber=studentroll;
-       age=studentage;
+       this.name=studentname;
+       this.rollNumber=studentroll;
+       this.age=studentage;
    }
    //method
     void dsiplaydetails(){
