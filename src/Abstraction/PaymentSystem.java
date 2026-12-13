@@ -1,4 +1,4 @@
-package Package;
+package Abstraction;
 
 
 abstract class Payment{
@@ -67,6 +67,5 @@ public class PaymentSystem {
          p = new cashpayment(300, "Counter");
          p.makepayment();
          p.paymentsuccess();
-
      }
 }
