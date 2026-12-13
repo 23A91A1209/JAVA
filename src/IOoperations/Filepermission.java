@@ -8,7 +8,7 @@ public class Filepermission {
     public static void main(String[]  args) throws IOException {
         File file = new File("employee.txt");
         System.out.println("Readable: "+file.canRead());
-        System.out.println("Witable: "+file.canRead());
+        System.out.println("Witable: "+file.canWrite());
         System.out.println("Executeable: "+file.canExecute());
 
         //changing file permissions
