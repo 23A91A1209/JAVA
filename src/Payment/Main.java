@@ -11,6 +11,7 @@ public class Main {
         payments.add(new WalletPayment(103,1000));
 
         for(payment p:payments){
+            System.out.println(p);
             System.out.println(p.receipt());
             //instanceof is a class that checks whether an object belongs to a particular class or implements a particular interface
             if(p instanceof Refundable){

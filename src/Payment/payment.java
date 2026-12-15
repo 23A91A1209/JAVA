@@ -32,6 +32,10 @@ abstract class payment {
         return "PaymentID:"+getPaymentID()+"\namount: "+getAmount()+"\nFee is" +fee+"\nthe total amount is: "+total;
     }
 
+    public String toString(){
+        return getClass().getSimpleName()+"ID: "+getPaymentID()+"Amount: "+getAmount();
+    }
+
 }
 
 class CreditPayment extends payment implements Refundable{
@@ -46,6 +50,9 @@ class CreditPayment extends payment implements Refundable{
     public double refund(){
         return getAmount();
     }
+
+
+
 
 }
 
